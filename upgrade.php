@@ -231,6 +231,7 @@ try {
         case '4.5.3':
         case '4.5.4':
         case '4.5.5':
+        case '4.5.6':
         default:
             // Finally, upgrade plugins.
             echo PHP_EOL;
