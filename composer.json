@@ -33,7 +33,7 @@
         "minishlink/web-push": "10.*",
         "monolog/monolog": "3.*",
         "robmorgan/phinx": "0.15.*",
-        "smarty/smarty": "4.5.*",
+        "smarty/smarty": "4.6.*",
         "symfony/yaml": "7.*",
         "tinymce/tinymce": "8.*"
     },
